@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Digital Art</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../index.html">DIGITAL ART <span>✦</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="Definition.html">Definition</a>
+            <a href="History.html">History</a>
+            <a href="Tools.html">Tools</a>
+            <a href="Types.html">Types</a>
+            <a href="Contact.html" aria-current="page">Contact / Help</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-layout" aria-labelledby="contact-title">
+            <header class="section-page-heading">
+                <p class="section-page-kicker">Questions or Feedback</p>
+                <h2 class="contact-title section-page-title" id="contact-title">Contact Us</h2>
+                <p class="contact-intro section-page-subtitle">Any questions or remarks? Just write us a message!</p>
+            </header>
+
+            <form class="contact-form" id="contact-form">
+                <div class="contact-primary-fields">
+                    <div class="contact-field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" maxlength="100" placeholder="Enter a valid email address" required aria-describedby="email-hint">
+                        <small id="email-hint">Use a complete address, such as name@example.com.</small>
+                    </div>
+                    <div class="contact-field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" minlength="2" maxlength="50" pattern="[A-Za-z ]+" placeholder="Enter your Name" required aria-describedby="name-hint">
+                        <small id="name-hint">Enter 2-50 letters; spaces are allowed.</small>
+                    </div>
+                </div>
+
+                <details class="contact-extra-details" open>
+                    <summary>Additional Message Details</summary>
+                    <div class="contact-extra-fields">
+                        <div class="contact-field">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" pattern="[0-9()+ -]{7,20}" maxlength="20" placeholder="Enter a phone number" required aria-describedby="phone-hint">
+                            <small id="phone-hint">Use 7-20 digits or phone characters: +, (), spaces, or hyphens.</small>
+                        </div>
+                        <div class="contact-field">
+                            <label for="preferred-date">Preferred Response Date</label>
+                            <input type="date" id="preferred-date" name="preferred-date" required aria-describedby="date-hint">
+                            <small id="date-hint">Choose a date for when you would like a response.</small>
+                        </div>
+                        <div class="contact-field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" minlength="5" maxlength="80" placeholder="Describe your topic" required aria-describedby="subject-hint">
+                            <small id="subject-hint">Enter at least 5 characters describing your topic.</small>
+                        </div>
+                        <div class="contact-field contact-message-field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" minlength="10" maxlength="600" placeholder="Write your message" required aria-describedby="message-hint"></textarea>
+                            <small id="message-hint">Write at least 10 characters; the limit is 600 characters.</small>
+                        </div>
+                        <label class="contact-checkbox">
+                            <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-hint">
+                            I confirm that this message may be used to respond to my question.
+                        </label>
+                        <small id="consent-hint">Consent is required before submitting the form.</small>
+                    </div>
+                </details>
+
+                <button class="nav-button contact-submit" type="submit">SUBMIT</button>
+                <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="contact-info-strip" aria-label="Contact information">
+            <article class="contact-info-card">
+                <div class="contact-info-icon" aria-hidden="true">✦</div>
+                <h3>ABOUT THE CLUB</h3>
+                <p>Digital Art Guide<br>Creative Learning</p>
+            </article>
+            <article class="contact-info-card">
+                <div class="contact-info-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" role="img"><path d="M7.1 2.5l2.8 5.2-2 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2 5.2 2.8-.8 3.1c-.3 1-1.2 1.7-2.3 1.7C10.3 22.2 2.8 14.7 2.8 6.1c0-1.1.7-2 1.7-2.3l2.6-.8z"/></svg>
+                </div>
+                <h3>PHONE (LANDLINE)</h3>
+                <p>+1 (202) 555-0142<br>+1 (202) 555-0175</p>
+            </article>
+            <article class="contact-info-card">
+                <div class="contact-info-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" role="img"><path d="M12 2a7 7 0 017 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 017-7zm0 9.5A2.5 2.5 0 1012 6a2.5 2.5 0 000 5.5z"/></svg>
+                </div>
+                <h3>OUR EMAIL</h3>
+                <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+            </article>
+        </section>
+
+        <section class="faq-section" id="faq" aria-labelledby="faq-title">
+            <h2 class="glow" id="faq-title">Help / FAQ</h2>
+            <details>
+                <summary>What is digital art?</summary>
+                <p>Digital art is artwork created or edited with technology such as computers, tablets, monitors, and creative software.</p>
+            </details>
+            <details>
+                <summary>What equipment do I need to start?</summary>
+                <p>A computer or tablet and a digital drawing app are enough for beginners. A pen tablet or pen display can add pressure-sensitive control.</p>
+            </details>
+            <details>
+                <summary>Is digital art software free?</summary>
+                <p>Some programs are free, while others require a purchase or subscription. Check the Software page for options and platform availability.</p>
+            </details>
+            <details>
+                <summary>How can I contact the website team?</summary>
+                <p>Use the contact form above or email <a href="mailto:hello@example.com">hello@example.com</a>. Please include the topic of your question.</p>
+            </details>
+        </section>
+
+        <button class="nav-button back" type="button" onclick="location.href='../index.html'">BACK TO HOME</button>
+    </main>
+
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const contactStatus = document.getElementById("contact-status");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            contactStatus.textContent = "Thank you! This demo form is not connected to a server yet.";
+            contactForm.reset();
+        });
+    </script>
+</body>
+
+</html>
