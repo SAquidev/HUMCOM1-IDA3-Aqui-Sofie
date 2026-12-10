@@ -12,4 +12,4 @@ Open `index.html` in a web browser. The site uses local HTML, CSS, image, and fo
 - `pages/` — topic pages
 - `css/style.css` — shared styles and font files
 - `images/` — images used by the pages
-- `docs/DESIGN_NOTES.pdf` — design notes
+- `docs/DESIGN_NOTES.docx` — design notes
